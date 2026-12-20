@@ -1,5 +1,5 @@
 class Mop < Formula
-  desc "modeio all-in-one process monitor with AI security review"
+  desc "Linux process monitor with AI security review by ModeIO"
   homepage "https://github.com/mode-io/mop"
   url "https://github.com/mode-io/mop.git",
       tag: "v0.9.4",

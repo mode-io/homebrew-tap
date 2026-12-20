@@ -1,6 +1,6 @@
-# Mode IO Homebrew Tap
+# ModeIO Homebrew Tap
 
-Homebrew formulas for Mode IO tools.
+Homebrew formulas for ModeIO tools.
 
 ## Install
 
@@ -15,7 +15,7 @@ Formulas are added here as public releases become available.
 
 ## MOP
 
-modeio all-in-one process monitor with AI security review (Linux).
+MOP monitors Linux processes and helps you review AI agent activity.
 
 ```bash
 brew install mode-io/tap/mop
